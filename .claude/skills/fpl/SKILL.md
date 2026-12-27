@@ -8,6 +8,7 @@ Work in `fpl/`. Put downloaded data in the session scratchpad, never in the repo
 2. **Scouts (parallel agents):** two availability-and-morale scouts (ten clubs each) and one market analyst (1X2 odds, analyst views, blanks/doubles). Scouts must cite dated sources, label fact/quote/rumour, and never guess emotions without a public quote or event. Each returns start chances for the next three gameweeks.
 3. **Overrides:** write `scouting/gwNN.json` in the format of `gw18.json`. Emotion enters only through start chance.
 4. **Quant:** run `backtest.py`, `calibrate.py`, and `plan.py DATA scouting/gwNN.json --first NN`. `--budget` is in tenths of a million. Use `lock` / `ban` lists (player ids) in the overrides for what-ifs.
+   Main forecast: `live.py HIST_DIR DATA scouting/gwNN.json NN squad.json` (see README for the history files). Use `plan.py` as a second opinion; prefer players both methods like.
 5. **Red team:** rerun with the most owned omitted player locked in and with start chances varied. Prefer the pick that survives; report near-ties as near-ties.
 6. **Report:** squad, XI, captain, vice, bench order, chip, probabilities, and what to recheck before the deadline.
 
