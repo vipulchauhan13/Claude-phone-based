@@ -13,4 +13,5 @@ Work in `fpl/`. Put downloaded data in the session scratchpad, never in the repo
 6. **Report:** squad, XI, captain, vice, bench order, chip, probabilities, and what to recheck before the deadline.
 
 `plan.py` builds a squad from scratch; it does not price transfers or hits. For an existing team, compare its squad with the output and take the largest gains that fit the free transfers.
+The current squad, purchase prices, bank, free transfers and chips are in `fpl/squad.json`: pass it to `live.py`, and update it after every confirmed change.
 Never promise a finishing percentile. Never log in to or change the user's FPL account.
